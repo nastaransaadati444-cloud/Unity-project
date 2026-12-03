@@ -22,9 +22,24 @@ public class Lander2 : MonoBehaviour
         
     }
 
+
+    // Physics of the object regardless of frame rate
     private void FixedUpdate()
     {
-        
+        if (Keyboard.current.upArrowKey.isPressed)
+        {
+
+        }
+
+        if (Keyboard.current.rightArrowKey.isPressed)
+        {
+
+        }
+
+        if (Keyboard.current.leftArrowKey.isPressed)
+        {
+
+        }
     }
 
     // Update is called once per frame
