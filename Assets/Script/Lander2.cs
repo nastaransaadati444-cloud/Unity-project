@@ -12,7 +12,8 @@ public class Lander2 : MonoBehaviour
     
     private void Awake()
     {
-
+        // assigning the the object to the Rigidbody2D
+        landerRigidbody2D = GetComponent<Rigidbody2D>();
     }
 
     // Start is called before the first frame update
