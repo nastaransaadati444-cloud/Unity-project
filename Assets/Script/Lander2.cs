@@ -28,17 +28,20 @@ public class Lander2 : MonoBehaviour
     {
         if (Keyboard.current.upArrowKey.isPressed)
         {
-            landerRigidbody2D.AddForce(transform.up);
+            float force = 700f;
+            landerRigidbody2D.AddForce(force * transform.up * Time.deltaTime);
         }
 
         if (Keyboard.current.rightArrowKey.isPressed)
         {
-            landerRigidbody2D.AddTorque( -5  * Time.deltaTime );
+            float turnRight = -100f; 
+            landerRigidbody2D.AddTorque( turnRight  * Time.deltaTime );
         }
 
         if (Keyboard.current.leftArrowKey.isPressed)
         {
-            landerRigidbody2D.AddTorque(5 * Time.deltaTime );
+            float turnLeft = 100f;
+            landerRigidbody2D.AddTorque( turnLeft * Time.deltaTime );
         }
     }
 
