@@ -28,7 +28,7 @@ public class Lander2 : MonoBehaviour
     {
         if (Keyboard.current.upArrowKey.isPressed)
         {
-
+            landerRigidbody2D.AddForce(transform.up);
         }
 
         if (Keyboard.current.rightArrowKey.isPressed)
