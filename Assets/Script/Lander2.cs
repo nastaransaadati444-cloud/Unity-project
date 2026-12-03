@@ -33,12 +33,12 @@ public class Lander2 : MonoBehaviour
 
         if (Keyboard.current.rightArrowKey.isPressed)
         {
-
+            landerRigidbody2D.AddTorque( -5  * Time.deltaTime );
         }
 
         if (Keyboard.current.leftArrowKey.isPressed)
         {
-
+            landerRigidbody2D.AddTorque(5 * Time.deltaTime );
         }
     }
 
