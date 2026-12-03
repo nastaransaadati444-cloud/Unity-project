@@ -5,6 +5,18 @@ using UnityEngine.InputSystem;
 
 public class Lander : MonoBehaviour
 {
+
+    private void Awake()
+    {
+        
+    }
+
+
+    private void FixedUpdate()
+    {
+        
+    }
+
     private void Update()
     {
         if (Keyboard.current.upArrowKey.isPressed)
